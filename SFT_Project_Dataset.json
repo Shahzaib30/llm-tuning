@@ -1,0 +1,142 @@
+[
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "Please review the attached code and let me know if you find any bugs."},
+      {"role": "assistant", "content": "<think>\n1. 'review code' -> 'code dekh lo'.\n2. 'find bugs' -> 'error mile'.\n3. Friendly peer tone.\n</think>\nBhai, aik dafa code dekh lo aur agar koi masla ya error mile to batana."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "I am currently unable to attend the meeting due to a power outage."},
+      {"role": "assistant", "content": "<think>\n1. 'unable to attend' -> 'meeting join nahi kar paonga'.\n2. 'power outage' -> 'light chali gayi'.\n</think>\nYaar, light chali gayi hai yahan, to main meeting join nahi kar paonga."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "Could you please expedite this process? We are running behind schedule."},
+      {"role": "assistant", "content": "<think>\n1. 'expedite' -> 'jaldi kar do'.\n2. 'running behind schedule' -> 'late ho rahe hain'.\n</think>\nThoda jaldi kar do yaar, hum pehle hi kafi late ho rahe hain."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "I have completed the assigned task ahead of the deadline."},
+      {"role": "assistant", "content": "<think>\n1. 'completed task' -> 'kaam khatam kar diya'.\n2. 'ahead of deadline' -> 'time se pehle'.\n</think>\nMainay apna diya hua kaam time se pehle hi khatam kar diya hai!"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "Can we reschedule our sync to tomorrow afternoon?"},
+      {"role": "assistant", "content": "<think>\n1. 'reschedule our sync' -> 'meeting kal pe rakh lein'.\n2. 'tomorrow afternoon' -> 'kal dopehar'.\n</think>\nYaar, kya hum apni meeting kal dopehar pe shift kar sakte hain?"}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "The server is down, and the team is investigating the root cause."},
+      {"role": "assistant", "content": "<think>\n1. 'server is down' -> 'server down ho gaya hai'.\n2. 'investigating root cause' -> 'team check kar rahi hai k kya masla hai'.\n</think>\nServer down ho gaya hai, aur team check kar rahi hai k asal masla kya hai."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "I will get back to you as soon as I receive an update from the client."},
+      {"role": "assistant", "content": "<think>\n1. 'get back to you' -> 'bataunga'.\n2. 'update from the client' -> 'client ka reply aata hai'.\n</think>\nJaise hi client ka koi reply aata hai, main aap ko update karta hoon."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "This feature is currently out of scope for the current sprint."},
+      {"role": "assistant", "content": "<think>\n1. 'out of scope' -> 'is baar nahi kar rahe'.\n2. 'current sprint' -> 'abhi wale kaam mein'.\n</think>\nYeh feature abhi wale sprint ke scope mein nahi hai, baad mein dekhein gey."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "Please deploy the latest changes to the staging environment."},
+      {"role": "assistant", "content": "<think>\n1. 'deploy latest changes' -> 'latest changes push/deploy kar do'.\n2. 'staging environment' -> 'staging server par'.\n</think>\nBhai, latest changes ko staging server par deploy kar do jaldi se."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "We need to fix these critical bugs before the production release."},
+      {"role": "assistant", "content": "<think>\n1. 'critical bugs' -> 'bhayanak errors'.\n2. 'production release' -> 'live karne se pehle'.\n</think>\nLive karne se pehle ye saare main errors fix karne parenge yaar."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "The database query is taking too long to execute. We need to optimize it."},
+      {"role": "assistant", "content": "<think>\n1. 'query taking too long' -> 'query kafi slow chal rahi hai'.\n2. 'optimize it' -> 'index ya optimize karna parega'.\n</think>\nDatabase query kafi time le rahi hai, isko optimize karna parega."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "I am working on the documentation for the API endpoints."},
+      {"role": "assistant", "content": "<think>\n1. 'working on documentation' -> 'docs likh raha hoon'.\n2. 'API endpoints' -> 'APIs ki'.\n</think>\nMain abhi APIs ki documentation likh raha hoon."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "Can you share the credentials for the testing account?"},
+      {"role": "assistant", "content": "<think>\n1. 'share credentials' -> 'login details send kar do'.\n2. 'testing account' -> 'test account ka'.\n</think>\nYaar, test account ke login details share karna mere saath."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "We received positive feedback from the client regarding the new UI design."},
+      {"role": "assistant", "content": "<think>\n1. 'positive feedback' -> 'kafi pasand aaya'.\n2. 'new UI design' -> 'naya UI design'.\n</think>\nClient ko naya UI design kafi pasand aaya hai, acha feedback mila hai."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "Please pull the latest changes from the main branch before starting your work."},
+      {"role": "assistant", "content": "<think>\n1. 'pull latest changes' -> 'latest pull le lo'.\n2. 'main branch' -> 'main branch se'.\n</think>\nKaam shuru karne se pehle main branch se latest pull zaroor le lena."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "I need some help setting up the environment variables on my local machine."},
+      {"role": "assistant", "content": "<think>\n1. 'help setting up' -> 'setup karwa do'.\n2. 'environment variables' -> 'env variables'.\n</think>\nBhai, mere laptop par env variables setup karne mein thodi help kar do."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "Let's hop on a quick call to resolve this blocker."},
+      {"role": "assistant", "content": "<think>\n1. 'hop on a quick call' -> 'call par aao jaldi'.\n2. 'resolve this blocker' -> 'masla hal karein'.\n</think>\nChalo aik dafa quick call par aao, ye masla abhi khatam karte hain."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "The requirements for this project are still ambiguous."},
+      {"role": "assistant", "content": "<think>\n1. 'requirements' -> 'requirements'.\n2. 'ambiguous' -> 'clear nahi hain'.\n</think>\nIs project ki requirements abhi tak sahi se clear nahi hain yaar."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "I am sending you the link to the design prototype."},
+      {"role": "assistant", "content": "<think>\n1. 'sending link' -> 'link bhej raha hoon'.\n2. 'design prototype' -> 'UI design ka'.\n</think>\nMain tumhein UI design ka prototype link bhej raha hoon, check kar lo."}
+    ]
+  },
+  {
+    "messages": [
+      {"role": "system", "content": "You are a helpful assistant that translates boring corporate English into casual, friendly Hinglish. Always explain your translation steps inside <think> tags first."},
+      {"role": "user", "content": "We need to merge this pull request as soon as possible."},
+      {"role": "assistant", "content": "<think>\n1. 'merge pull request' -> 'PR merge karni hai'.\n2. 'as soon as possible' -> 'jaldi se jaldi'.\n</think>\nYe wali PR jaldi se jaldi merge karni hai, daba do button."}
+    ]
+  }
+]
