@@ -1,77 +1,58 @@
-# LLM Tuning: Supervised Fine-Tuning & Alignment (SFT, DPO, RLHF)
+# LLM Tuning: Supervised Fine-Tuning & Alignment Notes (SFT, DPO)
 
-This repository contains university-level projects focused on fine-tuning and aligning Large Language Models (LLMs). It covers the standard alignment pipeline, including Supervised Fine-Tuning (SFT), Direct Preference Optimization (DPO), and Reinforcement Learning from Human Feedback (RLHF/PPO).
+Hands-on experiments in fine-tuning and aligning a small open-weight LLM
+(`Qwen/Qwen3-0.6B`) using Hugging Face TRL, covering Supervised Fine-Tuning (SFT) with
+LoRA and conceptual/exploratory notes on Direct Preference Optimization (DPO).
 
-## 🚀 Overview
+## What's Actually Here
 
-The goal of this project is to take a base LLM and guide it through three critical stages of modern training:
-1. **Supervised Fine-Tuning (SFT):** Teaching the model how to follow specific instructions.
-2. **Direct Preference Optimization (DPO):** Aligning the model with human preferences using pairwise data (cleaner, more stable alternative to RLHF).
-3. **Reinforcement Learning (RLHF/PPO/RLOO):** Optimizing the model's outputs using a reward model and reinforcement learning algorithms like PPO or RLOO (REINFORCE Leave-One-Out).
+### 1. SFT — "Henglish" Translator (implemented, trained)
 
----
+`SFT_Project.py` fine-tunes `Qwen/Qwen3-0.6B` with LoRA (r=8, alpha=16, targeting
+`q/k/v/o_proj`) via `trl.SFTTrainer` on `SFT_Project_Dataset.json`, to turn stiff
+corporate English into casual, friendly Hinglish — with the model explaining its
+translation reasoning inside `<think>` tags first.
 
-## 🔧 Installation & Setup
+The trained adapter is checked into `henglish_lora_model/`. Run it with:
 
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com
-   cd llm-tuning
-   ```
+```bash
+python SFT_Project.py           # train
+python SFT_TEST_Project.py      # load the adapter and generate a sample translation
+```
 
-2. **Create a virtual environment:**
-   ```bash
-   python3 -m venv venv
-   source venv/bin/activate  # On Windows: venv\Scripts\activate
-   ```
+### 2. DPO — Concept Notes (exploratory, not a trained pipeline)
 
-3. **Install dependencies:**
-   ```bash
-   pip install -r requirements.txt
-   ```
+`DPO_Trainer.ipynb` is a short, worked explanation of *why* DPO complements SFT
+(SFT only ever reinforces correct examples; DPO also actively pushes the model away
+from a "rejected" response and toward a "chosen" one) — not a full training run.
 
----
+### 3. Getting-Started Notebooks
 
-## 🏋️‍♂️ Training Pipelines
+- `TRL_Getting-Started.ipynb` — first look at the TRL library.
+- `Datasets_format.ipynb` — how TRL expects SFT/preference datasets to be shaped.
 
-### 1. Supervised Fine-Tuning (SFT)
-Trains the base model on instructional datasets (e.g., Alpaca format) using LoRA/QLoRA for parameter-efficient fine-tuning.
-* **Run:** `python src/train_sft.py`
+## Setup
 
-### 2. Direct Preference Optimization (DPO)
-Aligns the SFT model directly on pairwise choice data (chosen vs. rejected responses) without needing a separate reward model.
-* **Run:** `python src/train_dpo.py`
+```bash
+python3 -m venv venv
+source venv/bin/activate  # Windows: venv\Scripts\activate
+pip install torch transformers trl peft datasets accelerate
+```
 
-### 3. Reinforcement Learning (RLHF / RLOO)
-Uses online reinforcement learning (PPO or RLOO variance-reduction techniques) to maximize scores given by a custom reward model.
-* **Run:** `python src/train_rlhf.py`
+(No `requirements.txt` is checked in yet — the imports actually used across the
+scripts/notebooks are `torch`, `transformers`, `trl`, `peft`, and `datasets`.)
 
----
+## Model Weights
 
-## 💾 Model Weights (.pth)
+The trained LoRA adapter lives directly in `henglish_lora_model/` (adapter config +
+safetensors, a few hundred MB). No Git LFS is required — it's a small adapter, not
+full model weights.
 
-The trained weights (ranging between 50MB to 80MB due to LoRA adapters) are stored directly in this repository for grading convenience.
+## Tech Stack
 
-If you are cloning this repository, ensure you have **Git LFS** installed, or download them manually from the `weights/` directory.
+Python, PyTorch, Hugging Face Transformers, TRL, PEFT/LoRA, Qwen3-0.6B.
 
----
+## Roadmap
 
-## 📊 Results & Evaluation
-
-*(Pro-tip: Replace this with your project's specific metrics, loss curves, or generation examples)*
-
-
-| Method | Win Rate % (vs Base) | Avg. Response Length | Training Time |
-| :--- | :---: | :---: | :---: |
-| **Base Model** | — | 120 tokens | — |
-| **SFT** | 65% | 150 tokens | ~1.5 hours |
-| **DPO** | 78% | 135 tokens | ~2 hours |
-| **RLOO** | 82% | 140 tokens | ~3.5 hours |
-
----
-
-## 🛠️ Built With
-
-* **Hugging Face** (Transformers, PEFT, TRL, Accelerate)
-* **PyTorch** (Core Deep Learning Framework)
-* **Weights & Biases** (Experiment Tracking)
+A full RLHF/PPO or RLOO reinforcement-learning stage (reward model + online RL) is a
+planned next step, not yet implemented in this repo.
